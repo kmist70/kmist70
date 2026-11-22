@@ -20,7 +20,7 @@ insert this when currently working
 | Project | Description | Stack |
 |---|---|---|
 | [ASL Translator](https://github.com/kmist70/asl-translator) | [IN PROGRESS] Real-time computer vision website that converts landmarks from gestures into English | Python · TensorFlow · MediaPipe · OpenCV |
-| [MemeFocus](https://github.com/kmist70/memefocus) | Real-time computer vision program that detects focus loss and delivers meme-based nudges to keep you on task | Python · MediaPipe · OpenCV |
+| [SSBU Optimizer](https://github.com/kmist70/ssbu-optimizer) | Interactive dashboard that analyzes match data to surface actionable strategy improvements for Smash Ultimate players | Python · Pandas · Streamlit |
 | [Fake News Detector](https://github.com/kmist70/fake-news-detector) | Multimodal misinformation classifier that cross-references text, image, and audio signals using a PyTorch model | Python · PyTorch · Streamlit |
 
 **[View All Projects](https://github.com/kmist70?tab=repositories)**
