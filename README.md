@@ -9,7 +9,7 @@ CS @ UIUC ('28, MCS '29). I build tools that solve a specific problem, then ship
 
 ## Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,git,vscode,github,linux,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,git,vscode,github,docker,linux,gcp,mysql,tensorflow,pytorch" />
 </p>
 
 ## Featured Projects
